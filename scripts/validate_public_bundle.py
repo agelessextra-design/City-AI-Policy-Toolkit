@@ -12,6 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 REQUIRED_FILES = [
     "AGENTS.md",
+    "CLAUDE.md",
+    ".claude/commands/city-intake.md",
+    ".claude/commands/build-module.md",
+    ".claude/commands/readiness-check.md",
+    "docs/quickstart/first-session.md",
+    "docs/quickstart/claude-model-guide.md",
+    "docs/quickstart/what-ready-for-review-means.md",
     "README.md",
     "CONTRIBUTING.md",
     "CODE_OF_CONDUCT.md",
@@ -157,6 +164,22 @@ def validate_public_boundary(errors: list[str]) -> None:
                 )
 
 
+def validate_descriptive_markers(errors: list[str]) -> None:
+    bare = re.compile(r"\[\[(REQUIRES_LOCAL_DECISION|REQUIRES_LOCAL_RESEARCH|REQUIRES_LEGAL_REVIEW|OPTIONAL_IF)\]\]")
+    for path in all_markdown_files():
+        text = path.read_text(encoding="utf-8", errors="replace")
+        rel_file = path.relative_to(ROOT)
+        for match in bare.finditer(text):
+            line_start = text.rfind("\n", 0, match.start()) + 1
+            line_end = text.find("\n", match.end())
+            line = text[line_start:line_end if line_end != -1 else None]
+            if re.search(r"\b(never|not|bare)\b", line, flags=re.IGNORECASE):
+                continue  # documented counter-example
+            errors.append(
+                f"{rel_file}:{line_number(text, match.start())}: bare marker without description: {match.group(0)}"
+            )
+
+
 def main() -> int:
     errors: list[str] = []
     validate_required_files(errors)
@@ -164,6 +187,7 @@ def main() -> int:
     validate_prompt_packs(errors)
     validate_template_families(errors)
     validate_public_boundary(errors)
+    validate_descriptive_markers(errors)
 
     if errors:
         print("Public bundle validation failed:")

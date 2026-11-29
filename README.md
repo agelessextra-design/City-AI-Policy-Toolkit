@@ -15,7 +15,11 @@ A modular system for city teams to build high-fidelity municipal AI policy and o
 - **Community Trust:** Public notice, engagement, and redress frameworks.
 
 ## AI Assistant Readiness
-This repository is optimized for use with AI assistants (Codex, Claude Code, etc.). See `AGENTS.md` for specific instructions on how to leverage these tools to generate city-specific artifacts from these templates.
+This repository works with AI assistants such as Claude Code and Codex. `AGENTS.md` holds the operating rules, and `CLAUDE.md` loads them automatically in Claude Code.
+
+- First time? Follow `docs/quickstart/first-session.md`.
+- Choosing a Claude model: see `docs/quickstart/claude-model-guide.md`.
+- Before sharing a draft, read `docs/quickstart/what-ready-for-review-means.md`.
 
 ## Boundaries
 - **Toolkit, not Package:** This is a set of tools to build a policy, not a finished policy itself.
@@ -24,5 +28,5 @@ This repository is optimized for use with AI assistants (Codex, Claude Code, etc
 
 ## Maintenance
 - Keep naming consistent and searchable.
-- Preserve `[[REQUIRES_LOCAL_DECISION]]` markers.
+- Preserve `[[REQUIRES_LOCAL_DECISION: ...]]` markers, and always say what is missing after the colon.
 - See `CONTRIBUTING.md` for details.
