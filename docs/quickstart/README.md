@@ -23,4 +23,4 @@ Minimum quickstart topics:
 
 Do not copy internal workspace orchestration notes here. Rewrite for standalone public use.
 
-Start with `use-with-ai-assistants.md` when a city wants Codex, Claude Code, or another assistant to help use the toolkit.
+Start with `use-with-ai-assistants.md` when a city wants Codex, Claude Code, or another assistant to help use the toolkit. Claude Code users can go straight to `first-session.md`, then `claude-model-guide.md`. City leaders should read `what-ready-for-review-means.md`.

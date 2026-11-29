@@ -4,6 +4,27 @@ This changelog records notable public toolkit changes.
 
 It starts with structure, not release history, because this package is still in a pre-public packaging stage.
 
+## [1.1.0] - 2026-11-29
+
+### Added
+
+- `CLAUDE.md`, which loads `AGENTS.md` automatically in Claude Code
+- Claude Code slash commands: `/city-intake`, `/build-module`, `/readiness-check`
+- `docs/quickstart/first-session.md`, a four-step first session for Claude Code or a similar agent
+- `docs/quickstart/claude-model-guide.md`, model and effort guidance for Opus 5.5, Sonnet 5.5, and Haiku 5.5
+- `docs/quickstart/what-ready-for-review-means.md`, a plain-language explainer for city leaders
+- Marker Rules and a skip-steps protocol in `AGENTS.md`
+- validator check that blocks bare `[[REQUIRES_...]]` markers in public docs
+
+### Changed
+
+- README points Claude Code users to the first session, model guide, and readiness explainer
+
+### Notes
+
+- tested in Claude Code against a fictional mock city with Opus 5.5 (high), Sonnet 5.5 (medium), and Haiku 5.5 (high)
+- the previous release is preserved as tag `v1.0.0-legacy` and branch `legacy-v1`
+
 ## [Unreleased]
 
 ### Added

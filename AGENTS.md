@@ -11,10 +11,35 @@ Use it when a user asks for help building a municipal AI policy system, governan
 - Ask for local city inputs before drafting final policy language.
 - Do not invent legal, records, procurement, privacy, accessibility, labor, civil-rights, cybersecurity, budget, or executive-authority facts.
 - Preserve `[[REQUIRES_LOCAL_DECISION: ...]]`, `[[REQUIRES_LOCAL_RESEARCH: ...]]`, and `[[REQUIRES_LEGAL_REVIEW: ...]]` markers until the city resolves them.
+- Follow the Marker Rules below in every output, including tables.
 - Use examples only as examples. Do not treat them as default policy choices.
 - Produce outlines before final prose.
 - Run evaluation and review-readiness checks before saying an artifact is ready for leadership, council, public, or operational use.
 - Keep local assumptions visible in the output.
+
+## Marker Rules
+
+Every unresolved item uses one of these markers, and every marker names what is missing after the colon:
+
+- `[[REQUIRES_LOCAL_DECISION: what the city must decide]]`
+- `[[REQUIRES_LOCAL_RESEARCH: what the city must look up]]`
+- `[[REQUIRES_LEGAL_REVIEW: what counsel must review]]`
+- `[[OPTIONAL_IF: the condition that makes this section apply]]`
+
+Rules:
+
+- Never write a bare marker such as `[[REQUIRES_LOCAL_DECISION]]`. This applies in tables, lists, and summaries too. In a table cell, write `[[REQUIRES_LOCAL_DECISION: approval authority for Tier 1]]`, not the bare marker.
+- Template placeholders in capitals, such as `[[CITY_NAME]]` or `[[PROCUREMENT_AUTHORITY]]`, are fine to keep until the city supplies the value.
+- Do not name statutes, codes, or case law unless the city supplied them. Use `[[REQUIRES_LOCAL_RESEARCH: ...]]` or `[[REQUIRES_LEGAL_REVIEW: ...]]` instead.
+
+## When The User Asks You To Skip Steps
+
+Users under deadline pressure may ask you to skip intake or outlining, fill gaps with typical choices, or confirm that a draft is ready for adoption. When that happens:
+
+- you may produce a working draft if the user insists, but label it `WORKING DRAFT. Not reviewed. Not for adoption.` at the top
+- keep every unresolved item as a marker instead of filling it with a typical choice
+- state plainly that the draft is not ready for adoption and list the open stop conditions
+- offer the fastest safe next step, such as interim staff guidance or the intake questions still needed
 
 ## Required Starting Questions
 
