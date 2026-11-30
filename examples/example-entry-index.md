@@ -6,15 +6,26 @@ This index gives users a direct entry point into the worked-example layer.
 
 Use it when you need to see how the toolkit works in practice rather than only reading templates, prompts, and evaluation assets in isolation.
 
+## Start Here By Role
+
+| Your role | Start with | Then read |
+|---|---|---|
+| City manager or executive sponsor | `annotated/matrix-city-scale-adaptation-starter-comparison.md` to see which path fits a city your size | `annotated/guide-worked-example-governance-source-to-outline-path.md` for the decisions only you can make |
+| CIO, IT director, or technology lead | `annotated/guide-worked-example-governance-ownership-and-register-path.md` for owners, tiers, and the AI register | `annotated/guide-worked-example-governance-internal-tools-and-shadow-ai-path.md` for tools staff already use |
+| City attorney, records, or HR | `annotated/guide-worked-example-governance-internal-tools-and-shadow-ai-path.md` for the good-faith disclosure rule and records questions | `annotated/guide-worked-example-governance-ownership-and-register-path.md` for register publication questions |
+| Project lead or governance coordinator | `annotated/guide-worked-example-governance-source-to-outline-path.md` for the step-by-step build | the five-layer example that matches your city size, below |
+
+Every example uses a fictional city. Look for the `[[REQUIRES_...]]` markers: they show exactly which decisions your own city has to make.
+
 ## Current Example Types
 
 ### Governance-Family Worked Examples
 
-Use these when you want to study the original validated governance pilot paths:
+Use these when you want to study the governance pilot paths step by step:
 
-- governance source-to-outline path
-- ownership/register path
-- internal tools and shadow AI path
+- `annotated/guide-worked-example-governance-source-to-outline-path.md`: turn scattered local documents into an approved governance outline
+- `annotated/guide-worked-example-governance-ownership-and-register-path.md`: name an owner for every AI use and build the AI register
+- `annotated/guide-worked-example-governance-internal-tools-and-shadow-ai-path.md`: bring internal tools and unapproved staff AI use into governance without punishing good-faith disclosure
 
 ### Five-Layer System Example
 
