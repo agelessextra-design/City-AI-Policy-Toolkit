@@ -10,6 +10,9 @@ Current promoted annotated examples:
 - `guide-worked-example-small-city-minimum-viable-five-layer-path.md`
 - `guide-worked-example-large-city-enterprise-five-layer-path.md`
 - `matrix-city-scale-adaptation-starter-comparison.md`
+- `guide-worked-example-governance-source-to-outline-path.md`
+- `guide-worked-example-governance-ownership-and-register-path.md`
+- `guide-worked-example-governance-internal-tools-and-shadow-ai-path.md`
 
 Priority future examples:
 

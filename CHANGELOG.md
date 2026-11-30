@@ -4,6 +4,18 @@ This changelog records notable public toolkit changes.
 
 It starts with structure, not release history, because this package is still in a pre-public packaging stage.
 
+## [1.1.1] - 2026-11-29
+
+### Added
+
+- three governance worked examples: source-to-outline, ownership and register, internal tools and shadow AI
+- "Start Here By Role" table in `examples/example-entry-index.md` for city managers, technology leads, legal and records staff, and project leads
+
+### Changed
+
+- README rebuilt around practical outcomes, with a "What This Repo Is And Is Not" section
+- examples index now links to the governance examples it previously only named
+
 ## [1.1.0] - 2026-11-29
 
 ### Added
